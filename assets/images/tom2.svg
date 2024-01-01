@@ -1,0 +1,46 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="150" viewBox="0 0 166 150">
+<defs>
+  <linearGradient id="shell" x2="1">
+    <stop stop-color="#70501c"/>
+    <stop offset=".24" stop-color="#b58b35"/>
+    <stop offset=".7" stop-color="#e5bd58"/>
+    <stop offset="1" stop-color="#70501c"/>
+  </linearGradient>
+  <linearGradient id="rim" x2="0" y2="1">
+    <stop stop-color="#f5f2e8"/>
+    <stop offset=".5" stop-color="#d8d0bd"/>
+    <stop offset="1" stop-color="#68747a"/>
+  </linearGradient>
+  <g id="lug">
+    <circle cy="0" r="5.5" fill="#59656a" stroke="#e2e2d9"/>
+    <rect x="-3" y="9" width="6" height="27" rx="2" fill="url(#rim)"/>
+  </g>
+</defs>
+
+<g transform="rotate(-17 83 75)">
+  <rect x="8" y="12" width="150" height="126" rx="3"
+        fill="url(#shell)" stroke="#59656a" stroke-width="2"/>
+
+  <rect x="5" y="5" width="156" height="13" rx="3" fill="url(#rim)"/>
+  <rect x="5" y="132" width="156" height="13" rx="3" fill="url(#rim)"/>
+
+  <g>
+    <use href="#lug" x="18" y="11"/>
+    <use href="#lug" x="44" y="11"/>
+    <use href="#lug" x="70" y="11"/>
+    <use href="#lug" x="96" y="11"/>
+    <use href="#lug" x="122" y="11"/>
+    <use href="#lug" x="148" y="11"/>
+  </g>
+
+  <g transform="translate(0 150) scale(1 -1)">
+    <use href="#lug" x="18" y="11"/>
+    <use href="#lug" x="44" y="11"/>
+    <use href="#lug" x="70" y="11"/>
+    <use href="#lug" x="96" y="11"/>
+    <use href="#lug" x="122" y="11"/>
+    <use href="#lug" x="148" y="11"/>
+  </g>
+</g>
+</svg>

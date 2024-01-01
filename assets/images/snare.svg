@@ -1,0 +1,68 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="260" viewBox="0 0 250 360">
+<defs>
+  <linearGradient id="shell" x2="1">
+    <stop stop-color="#0b5268"/>
+    <stop offset=".25" stop-color="#1687a0"/>
+    <stop offset=".7" stop-color="#07536b"/>
+    <stop offset="1" stop-color="#032f42"/>
+  </linearGradient>
+  <linearGradient id="metal" x2="1">
+    <stop stop-color="#66747a"/>
+    <stop offset=".35" stop-color="#f2f4f1"/>
+    <stop offset=".7" stop-color="#9ba7a9"/>
+    <stop offset="1" stop-color="#4c5a60"/>
+  </linearGradient>
+  <g id="topBolt">
+    <circle r="5" fill="#56636a" stroke="#d7ddda"/>
+    <circle r="1.5" fill="#eef0e9"/>
+  </g>
+  <g id="bottomBolt">
+    <circle r="5" fill="#56636a" stroke="#d7ddda"/>
+  </g>
+  <g id="lug">
+    <rect width="7" height="29" rx="2" fill="url(#metal)" stroke="#4e5b60"/>
+    <rect y="62" width="7" height="27" rx="2" fill="url(#metal)" stroke="#4e5b60"/>
+  </g>
+</defs>
+
+<rect x="22" y="8" width="204" height="111" rx="4" fill="url(#shell)" stroke="#59656a" stroke-width="3"/>
+<path d="M22 8H226V18H22Z M22 109H226V119H22Z" fill="url(#metal)" stroke="#69767a"/>
+
+<g>
+  <use href="#topBolt" x="28" y="8"/>
+  <use href="#topBolt" x="66" y="8"/>
+  <use href="#topBolt" x="104" y="8"/>
+  <use href="#topBolt" x="142" y="8"/>
+  <use href="#topBolt" x="180" y="8"/>
+  <use href="#topBolt" x="218" y="8"/>
+
+  <use href="#bottomBolt" x="28" y="119"/>
+  <use href="#bottomBolt" x="66" y="119"/>
+  <use href="#bottomBolt" x="104" y="119"/>
+  <use href="#bottomBolt" x="142" y="119"/>
+  <use href="#bottomBolt" x="180" y="119"/>
+  <use href="#bottomBolt" x="218" y="119"/>
+</g>
+
+<g>
+  <use href="#lug" x="27" y="22"/>
+  <use href="#lug" x="65" y="22"/>
+  <use href="#lug" x="103" y="22"/>
+  <use href="#lug" x="141" y="22"/>
+  <use href="#lug" x="179" y="22"/>
+  <use href="#lug" x="217" y="22"/>
+</g>
+
+<path d="M22 125L96 151L96 164 M226 125L152 151L152 164"
+      fill="none" stroke="url(#metal)" stroke-width="6"/>
+
+<rect x="122" y="151" width="7" height="145" fill="url(#metal)"/>
+<rect x="112" y="285" width="27" height="14" rx="3" fill="url(#metal)"/>
+
+<path d="M125 296L15 350 M125 296L235 350 M125 296L125 350"
+      fill="none" stroke="url(#metal)" stroke-width="6" stroke-linecap="round"/>
+
+<path d="M15 350l-8 4h17l-2-4 M235 350l-8 4h17l-2-4 M125 350l-7 4h15l-2-4"
+      fill="#26343a"/>
+</svg>

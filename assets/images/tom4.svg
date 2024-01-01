@@ -1,0 +1,60 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="220" viewBox="0 0 270 305">
+<defs>
+  <linearGradient id="shell" x2="1">
+    <stop stop-color="#0b3b2b"/>
+    <stop offset=".24" stop-color="#176747"/>
+    <stop offset=".7" stop-color="#27966a"/>
+    <stop offset="1" stop-color="#0b3b2b"/>
+  </linearGradient>
+  <linearGradient id="rim" x2="0" y2="1">
+    <stop stop-color="#f5f2e8"/>
+    <stop offset=".5" stop-color="#d8c9a8"/>
+    <stop offset="1" stop-color="#68747a"/>
+  </linearGradient>
+  <g id="lug">
+    <circle cy="0" r="6" fill="#59656a" stroke="#dce0da"/>
+    <rect x="-3" y="8" width="6" height="42" rx="2" fill="url(#rim)"/>
+  </g>
+</defs>
+
+<!-- Drum shell -->
+<rect x="18" y="12" width="232" height="177" rx="4"
+      fill="url(#shell)" stroke="#59656a" stroke-width="2"/>
+
+<!-- Top and bottom rims -->
+<rect x="15" y="5" width="238" height="13" rx="3" fill="url(#rim)"/>
+<rect x="15" y="184" width="238" height="13" rx="3" fill="url(#rim)"/>
+
+<!-- Top lugs -->
+<g>
+  <use href="#lug" x="25" y="11"/>
+  <use href="#lug" x="65" y="11"/>
+  <use href="#lug" x="105" y="11"/>
+  <use href="#lug" x="145" y="11"/>
+  <use href="#lug" x="185" y="11"/>
+  <use href="#lug" x="225" y="11"/>
+</g>
+
+<!-- Bottom lugs -->
+<g transform="translate(0 201) scale(1 -1)">
+  <use href="#lug" x="25" y="11"/>
+  <use href="#lug" x="65" y="11"/>
+  <use href="#lug" x="105" y="11"/>
+  <use href="#lug" x="145" y="11"/>
+  <use href="#lug" x="185" y="11"/>
+  <use href="#lug" x="225" y="11"/>
+</g>
+
+<!-- Side brackets -->
+<path d="M20 84H8V120H20 M250 84H262V120H250"
+      fill="none" stroke="url(#rim)" stroke-width="7"/>
+
+<!-- Stand legs -->
+<path d="M40 196L12 290 M125 196V290 M230 196L258 290"
+      stroke="url(#rim)" stroke-width="5" fill="none"/>
+
+<!-- Rubber feet -->
+<path d="M7 290h12l-3 7H5z M119 290h12l-3 7h-12z M253 290h12l-3 7h-12z"
+      fill="#293238"/>
+</svg>

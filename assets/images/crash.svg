@@ -1,0 +1,87 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="194" height="440" viewBox="0 0 194 440">
+
+  <defs>
+    <linearGradient id="metal" x1="0" x2="1">
+      <stop offset="0" stop-color="#777"/>
+      <stop offset=".35" stop-color="#eee"/>
+      <stop offset=".65" stop-color="#999"/>
+      <stop offset="1" stop-color="#555"/>
+    </linearGradient>
+
+    <linearGradient id="cymbal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9ca91"/>
+      <stop offset=".5" stop-color="#a99b68"/>
+      <stop offset="1" stop-color="#e0d2a1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cymbal -->
+  <path d="M2 40
+           Q48 28 91 12
+           Q96 8 101 11
+           Q145 5 191 0
+           Q151 16 105 28
+           Q55 34 2 40Z"
+        fill="url(#cymbal)"
+        stroke="#a99d72" stroke-width=".7"/>
+
+  <path d="M5 39 Q95 24 188 2"
+        fill="none" stroke="#e8ddb1" stroke-width=".8"/>
+
+  <ellipse cx="96" cy="11" rx="3" ry="2" fill="#81764e"/>
+
+  <!-- Cymbal mount -->
+  <path d="M92 29 L100 29 L100 38 L92 38Z"
+        fill="#555"/>
+  <ellipse cx="96" cy="38" rx="4" ry="2" fill="#333"/>
+
+  <!-- Main vertical pole -->
+  <rect x="95" y="39" width="3" height="271"
+        fill="url(#metal)"/>
+  <path d="M96 40 L96 309"
+        stroke="#fff" stroke-width=".6" opacity=".8"/>
+
+  <!-- Upper clamp -->
+  <rect x="94" y="140" width="7" height="10"
+        rx="2" fill="url(#metal)" stroke="#777" stroke-width=".5"/>
+  <circle cx="101" cy="145" r="2" fill="#555"/>
+
+  <!-- Lower clamp -->
+  <rect x="94" y="232" width="7" height="10"
+        rx="2" fill="url(#metal)" stroke="#777" stroke-width=".5"/>
+  <circle cx="101" cy="237" r="2" fill="#555"/>
+
+  <!-- Tripod central connector -->
+  <rect x="91" y="298" width="11" height="17"
+        rx="2" fill="url(#metal)" stroke="#777"/>
+  <circle cx="96.5" cy="307" r="2" fill="#555"/>
+
+  <!-- Tripod legs -->
+  <g fill="none" stroke="url(#metal)"
+     stroke-width="3.2" stroke-linecap="round">
+
+    <path d="M95 299 Q87 294 79 302 L24 432"/>
+    <path d="M98 299 Q106 294 113 303 L115 432"/>
+    <path d="M94 299 Q85 297 89 311 L25 432"/>
+
+  </g>
+
+  <!-- Rear/right leg -->
+  <path d="M99 300 Q108 299 113 310 L170 432"
+        fill="none" stroke="url(#metal)" stroke-width="3.2"
+        stroke-linecap="round"/>
+
+  <!-- Feet -->
+  <g fill="#333">
+    <path d="M21 431 Q25 429 29 432 L30 437 L20 437Z"/>
+    <path d="M109 431 Q113 429 117 432 L118 437 L109 437Z"/>
+    <path d="M165 431 Q170 429 174 432 L177 437 L167 437Z"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="98" cy="438" rx="80" ry="1"
+           fill="#ccc" opacity=".4"/>
+
+</svg>

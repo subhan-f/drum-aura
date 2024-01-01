@@ -1,35 +1,40 @@
-function playSound(event) {
-  const soundFolder = "./assets/sounds";
-  const drum = event.type === "click" ? this.textContent : event.key;
-  switch (drum) {
-    case "w":
-      new Audio(`${soundFolder}/tom-1.mp3`).play();
-      break;
-    case "a":
-      new Audio(`${soundFolder}/tom-2.mp3`).play();
-      break;
-    case "s":
-      new Audio(`${soundFolder}/tom-3.mp3`).play();
-      break;
-    case "d":
-      new Audio(`${soundFolder}/tom-4.mp3`).play();
-      break;
-    case "j":
-      new Audio(`${soundFolder}/snare.mp3`).play();
-      break;
-    case "k":
-      new Audio(`${soundFolder}/kick-bass.mp3`).play();
-      break;
-    case "l":
-      new Audio(`${soundFolder}/crash.mp3`).play();
-      break;
+"use strict";
+
+import {
+  DRUM_BEATS,
+  IMAGES_FOLDER_PATH,
+  SOUNDS_FOLDER_PATH,
+} from "./constants.js";
+
+function makeSound(soundFileName) {
+  new Audio(`${SOUNDS_FOLDER_PATH}/${soundFileName}`).play();
+}
+
+function animateButton(beatKey) {
+  const activeButton = document.querySelector(`.${beatKey}`);
+  activeButton.classList.add("pressed");
+  setTimeout(function () {
+    activeButton.classList.remove("pressed");
+  }, 100);
+}
+
+function playDrum(event) {
+  const beatKey = event.type === "click" ? this.textContent : event.key;
+  const drumBeat = DRUM_BEATS.find((beat) => beat.key === beatKey);
+
+  if (drumBeat) {
+    makeSound(drumBeat.soundFileName);
+    animateButton(drumBeat.key);
   }
 }
 
-document.addEventListener("keydown", playSound);
-
 const buttonElements = document.querySelectorAll(".drum");
+
 for (let i = 0; i < buttonElements.length; i++) {
   const element = buttonElements[i];
-  element.addEventListener("click", playSound);
+  element.textContent = DRUM_BEATS[i].key;
+  element.style.backgroundImage = `url(${IMAGES_FOLDER_PATH}/${DRUM_BEATS[i].imageFileName})`;
+  element.addEventListener("click", playDrum);
 }
+
+document.addEventListener("keydown", playDrum);

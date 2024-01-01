@@ -15,34 +15,6 @@ footer {
   font-family: sans-serif;
 }
 
-.w {
-  background: url("/assets/images/tom1.png");
-}
-
-.a {
-  background: url("/assets/images/tom2.png");
-}
-
-.s {
-  background: url("/assets/images/tom3.png");
-}
-
-.d {
-  background: url("/assets/images/tom4.png");
-}
-
-.j {
-  background: url("/assets/images/snare.png");
-}
-
-.k {
-  background: url("/assets/images/kick.png");
-}
-
-.l {
-  background: url("/assets/images/crash.png");
-}
-
 .set {
   margin: 10% auto;
 }
